@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do</title>
+    <style>
+        *{
+            box-sizing : border-box;
+            margin:0;
+            padding: 0;
+            font-family : "Poppins" , sans-serif;
+        }
+        body{
+            background-image: url(todo2v2.jpg);
+            background-size:cover;
+            
+            width: 100%;
+          height: 100%;
+          overflow: scroll;
+          /* background-position: center; */
+
+        }
+        .container{
+            width: fit-content;
+            margin: auto;
+            margin-top: 50px;
+            border: 2px solid rgba(54, 21, 21, 0.637);
+            padding: 15px;
+            border-radius:10px ;
+            background-color: rgba(0 , 0 ,0 , 0.08);
+        }
+        .boxs-container{
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+        form{
+            margin-bottom: 25px;
+            display: flex;
+            gap: 10px;
+        }
+        input{
+            width: 75%;
+            padding: 10px;
+            outline: none;
+            border-radius: 15px;
+            border: none;
+        }
+        button{
+            width: 25%;
+            padding: 5px ;
+            border-radius: 20px;
+            font-weight: 900;
+            
+            background-color: black;
+            color: aliceblue;
+            border: none;
+        }
+        button:hover{
+            background-color: rgb(14, 153, 207);
+            /* border: none; */
+        }
+        .box{
+            border: 1px solid rgba(54, 21, 21, 0.562);
+            padding:15px;
+            width: 220px;
+            border-radius: 5px;
+
+        }
+        .task{
+            background-color: rgba(54, 21, 21, 0.767) ;
+            border-radius: 5px;
+            margin-top: 5px;
+            padding: 10px;
+            color: aliceblue;
+        }
+        .task.isdrag{
+            background-color: rgb(14, 153, 207);
+            color: aliceblue;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <form action="" id="todo-form">
+            <input type="text" placeholder="New TODO...." id="todo-input" >
+                <button>ADD+</button>
+        </form>
+        <div class="boxs-container">
+         <div class="box" id="to-do">
+            <h3 class="heading" >TODO</h3>
+            <p class="task" draggable="true"> studing javascript </p>
+            <p class="task" draggable="true"> studing react </p>
+            <p class="task" draggable="true"> studing sass </p>
+         </div>
+         <div class="box" id="doing">
+            <h3 class="heading" >DOEING</h3>
+            <p class="task" draggable="true"> studing tailwind </p>
+           
+         </div>
+         <div class="box" id="done">
+            <h3 class="heading" >DONE</h3>
+            <p class="task" draggable="true"> studing css </p>
+            <p class="task" draggable="true"> studing html </p>
+           
+         </div>
+        </div>
+    </div>
+    <script src="todt.js"></script>
+</body>
+</html>
